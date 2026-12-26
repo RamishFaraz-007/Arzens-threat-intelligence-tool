@@ -1,0 +1,10 @@
+api_keys:
+  virustotal: "${VIRUSTOTAL_API_KEY}"
+  abuseipdb: "${ABUSEIPDB_API_KEY}"
+  alienvault: "${ALIENVAULT_API_KEY}"
+
+settings:
+  cache_file: "output/cache.json"
+  request_timeout: 10
+  max_retries: 3
+  rate_limit_delay: 2
